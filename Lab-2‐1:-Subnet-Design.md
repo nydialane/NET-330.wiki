@@ -62,4 +62,8 @@ Modes -
 
 - Global Configuration mode `(config)#`
 
+Moving Between Modes -
 
+- `enable` or `ena` Used to access Privileged Exec mode
+
+- `config terminal` or `config t` Used to access Global Configuration mode
