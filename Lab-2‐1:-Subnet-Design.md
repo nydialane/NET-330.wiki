@@ -14,7 +14,7 @@
 
 # 2: Commands to do things:
 
-VLAN Databases 
+**VLAN Databases**
 
 `conf t`
 
@@ -25,7 +25,15 @@ VLAN Databases
 `exit`
 
 
+**Assign ports**
 
+`enable`
+
+`config t` [enters configure terminal
+
+`interface range FastEthernet 0/4-12`
+
+`switchport access vlan 100`
 
 
 
