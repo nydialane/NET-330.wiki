@@ -29,7 +29,7 @@
 
 `enable`
 
-`config t` [enters configure terminal
+`config t` [enters configure terminal]
 
 `interface range FastEthernet 0/4-12`
 
