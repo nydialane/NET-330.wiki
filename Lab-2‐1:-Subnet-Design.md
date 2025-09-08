@@ -54,4 +54,12 @@
 
 # 3: Where am I? (navigating)
 
+Modes -
+
+- User EXEC mode `>`
+
+- Privileged EXEC mode `#`
+
+- Global Configuration mode `(config)#`
+
 
