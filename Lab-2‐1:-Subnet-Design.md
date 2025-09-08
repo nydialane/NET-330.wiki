@@ -54,7 +54,7 @@
 
 # 3: Where am I? (navigating)
 
-Modes -
+### Modes -
 
 - User EXEC mode `>`
 
@@ -62,7 +62,7 @@ Modes -
 
 - Global Configuration mode `(config)#`
 
-Moving Between Modes -
+### Moving Between Modes -
 
 - `enable` or `ena` Used to access Privileged Exec mode
 
@@ -72,7 +72,7 @@ Moving Between Modes -
 
 - `end` Used to go return right to Privileged EXEC mode
 
-Bonus Things - 
+### Bonus Things - 
 
 - `show run` or `show running-config` Used to display active configuration
 
