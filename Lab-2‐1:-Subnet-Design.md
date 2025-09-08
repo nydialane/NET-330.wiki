@@ -67,3 +67,13 @@ Moving Between Modes -
 - `enable` or `ena` Used to access Privileged Exec mode
 
 - `config terminal` or `config t` Used to access Global Configuration mode
+
+- `exit` Used to move back one level
+
+- `end` Used to go return right to Privileged EXEC mode
+
+Bonus Things - 
+
+- `show run` or `show running-config` Used to display active configuration
+
+- `show history` Used to display command history
