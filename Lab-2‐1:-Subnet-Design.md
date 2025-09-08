@@ -14,7 +14,7 @@
 
 # 2: Commands to do things:
 
-**VLAN Databases**
+### **VLAN Databases**
 
 `conf t`
 
@@ -25,7 +25,7 @@
 `exit`
 
 
-**Assign ports**
+### **Assign ports**
 
 `enable`
 
@@ -35,5 +35,23 @@
 
 `switchport access vlan 100`
 
+### **Trunk port creation**
+
+`conf t`
+
+`interface fastEthernet 0/1`
+
+`switchport mode trunk`
+
+`switchport trunk allowed vlan 1,100,110,130,140` [choose those that apply]
+
+### **Routing VLANs to IPs**
+
+`interface vlan 100`
+
+`ip address 10.17.11.1 255.255.255.0`
+
+
+# 3: Where am I? (navigating)
 
 
