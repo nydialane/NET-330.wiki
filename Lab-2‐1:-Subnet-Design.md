@@ -1,6 +1,5 @@
-1: Design Addressing
+# 1: Design Addressing
 
-***
 
 | VLAN | VLAN_NAME   | Hosts Needed | Network    | CIDR | First Host  | Last Host   | Broadcast   |
 |------|-------------|--------------|------------|------|-------------|-------------|-------------|
@@ -11,6 +10,21 @@
 | 100  | FacStaff    | 200          | 10.1.11.0  | /24  | 10.1.11.1   | 10.1.11.254 | 10.1.11.255 |
 | 130  | StuLab1     | 35           | 10.1.12.0  | /26  | 10.1.12.1   | 10.1.12.62  | 10.1.12.63  | 
 | 140  | StuLab2     | 35           | 10.1.12.64 | /26  | 10.1.12.65  | 10.1.12.127 | 10.1.12.128 |
+
+
+# 2: Commands to do things:
+
+VLAN Databases 
+
+`conf t`
+
+`vlan 100`
+
+`name FacStaff`
+
+`exit`
+
+
 
 
 
