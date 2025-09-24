@@ -1,5 +1,7 @@
 # Lab 4-1 [Packet Tracer]
 
+<img width="1623" height="670" alt="image" src="https://github.com/user-attachments/assets/072644fc-b390-46fc-89eb-9a6968291d71" />
+
 ## VLSM Table:
 
 | VLAN Name         | VLAN # | Net/Mask           | Default Gateway   |
@@ -32,7 +34,7 @@
 
 `exit`
 
-Trunk ports:
+### Trunk ports:
 
 `conf t`
 
@@ -46,8 +48,6 @@ Trunk ports:
 
 `exit`
 
-
-SAVE!
+### SAVE!
 
 `copy run start` [must be in #]
-# Lab 4-1 [In class/Physical]
