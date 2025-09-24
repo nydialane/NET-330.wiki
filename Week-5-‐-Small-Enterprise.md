@@ -92,4 +92,26 @@ On Hospital Router:
 `copy run start` [Must be done in #]
 
 
+## Configure North-Core & South-Core: 
+
+### Add VLANS
+
+`conf t`
+
+`vlan 100`
+
+`name Clinic`
+
+**[REPEAT FOR ALL VLANS]**
+
+## Configure trunk ports:
+
+interface FastEthernet0/1 (Hospital-Router)
+switchport mode trunk
+switchport trunk allowed vlan 100,120,140
+interface FastEthernet0/2 (North-Wing-Switch/South-Wing-Switch)
+switchport mode trunk
+switchport trunk allowed vlan 100,120,140
+copy run start to save
+
 
