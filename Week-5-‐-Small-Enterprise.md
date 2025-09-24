@@ -18,6 +18,9 @@ On Hospital Router:
 
 `no shutdown`
 
+
+***
+
 ## Configure Hospital Router: 
 
 ### Enable Routing -
@@ -37,23 +40,8 @@ On Hospital Router:
 
 `exit`
 
-`vlan 200`
+**[REPEAT FOR ALL VLANS]**
 
-`name Visitor`
-
-`exit`
-
-`vlan 300`
-
-`name Office`
-
-`exit`
-
-`vlan 400`
-
-`name Counseling`
-
-`exit`
 
 ### Assigning IP addresses to VLAN interfaces - 
 
@@ -92,6 +80,8 @@ On Hospital Router:
 `copy run start` [Must be done in #]
 
 
+***
+
 ## Configure North-Core & South-Core: 
 
 ### Add VLANS
@@ -106,12 +96,20 @@ On Hospital Router:
 
 ## Configure trunk ports:
 
-interface FastEthernet0/1 (Hospital-Router)
-switchport mode trunk
-switchport trunk allowed vlan 100,120,140
-interface FastEthernet0/2 (North-Wing-Switch/South-Wing-Switch)
-switchport mode trunk
-switchport trunk allowed vlan 100,120,140
-copy run start to save
+`interface FastEthernet0/1` [Hospital-Router]
+
+`switchport mode trunk`
+
+`switchport trunk allowed vlan 100,200,300`
+
+`interface FastEthernet0/2` [North-Wing] or [South-Wing]
+
+`switchport mode trunk`
+
+`switchport trunk allowed vlan 100,200,300`
+
+**SAVE!!**
+
+`copy run start` [Must be done in #]
 
 
