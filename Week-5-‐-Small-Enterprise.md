@@ -10,6 +10,10 @@
 
 ## IMPORTANT!! Boot up vlan 1
 
+On Hospital Router:
+
+`conf t`
+
 `interface vlan 1`
 
 `no shutdown`
