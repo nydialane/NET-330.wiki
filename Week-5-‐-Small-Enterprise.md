@@ -6,7 +6,7 @@
 
 ## Packet Tracer Workspace:
 
-<img width="1625" height="814" alt="image" src="https://github.com/user-attachments/assets/c5a91ffd-baa4-45b7-867a-15fa4f5eb249" />
+<img width="1222" height="609" alt="image" src="https://github.com/user-attachments/assets/ecfd2f45-b867-4769-b6fc-fe4458d96525" />
 
 ## IMPORTANT!! Boot up vlan 1
 
