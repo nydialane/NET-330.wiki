@@ -1,2 +1,89 @@
 # Lab 5-1: Small Enterprise-Class Lab
 
+## IP Address/Subnetting Setup:
+
+<img width="762" height="209" alt="image" src="https://github.com/user-attachments/assets/ed291ad6-25c8-42f7-bbd1-e21e856e57df" />
+
+## Packet Tracer Workspace:
+
+<img width="1625" height="814" alt="image" src="https://github.com/user-attachments/assets/c5a91ffd-baa4-45b7-867a-15fa4f5eb249" />
+
+## IMPORTANT!! Boot up vlan 1
+
+`interface vlan 1`
+
+`no shutdown`
+
+## Configure Hospital Router: 
+
+### Enable Routing -
+
+`enable`
+
+`config t`
+
+`ip routing`
+
+
+### Add VLANs to Router -
+
+`vlan 100`
+
+`name Clinic`
+
+`exit`
+
+`vlan 200`
+
+`name Visitor`
+
+`exit`
+
+`vlan 300`
+
+`name Office`
+
+`exit`
+
+`vlan 400`
+
+`name Counseling`
+
+`exit`
+
+### Assigning IP addresses to VLAN interfaces - 
+
+`conf t`
+
+`interface vlan 1`
+
+`ip address 10.1.7.1 255.255.255.0`
+
+`exit`
+
+**[REPEAT FOR ALL VLANS] **
+
+Configure trunk ports -
+
+`interface FastEthernet0/1` [North-Core] or `interface FastEthernet0/2` [South-Core]
+
+`switchport trunk encapsulation dot1q`
+
+`switchport mode trunk`
+
+`switchport trunk allowed vlan 100,200,300`
+
+
+`interface FastEthernet0/3` [Data-Center-Core-Switch]
+
+`switchport trunk encapsulation dot1q`
+
+`switchport mode trunk`
+
+`switchport trunk allowed vlan 1`
+
+
+**SAVE!!**
+
+`copy run start` [Must be done in #]
+
