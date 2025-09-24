@@ -22,13 +22,27 @@
 
 `exit`
 
-Assigning IP to VLAN:
+### Assigning IP to VLAN:
 
 `conf t` 
 
 `interface vlan 100`
 
 `ip address 192.168.10.1 255.255.255.0` [don't forget subnet mask]
+
+`exit`
+
+Trunk ports:
+
+`conf t`
+
+`interface GigabitEthernet1/0/2`
+
+`switchport trunk encapsulation dot1q`
+
+`switchport mode trunk`
+
+`switchport trunk allowed vlan 100,110`
 
 `exit`
 
