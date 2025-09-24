@@ -1,5 +1,6 @@
+# VLSM Table:
 
-[Correct-VLSM-Table.pdf](https://github.com/user-attachments/files/22517096/Correct-VLSM-Table.pdf)
+<img width="926" height="548" alt="image" src="https://github.com/user-attachments/assets/148b114c-0949-4052-b572-d40c66645d67" /> 
 
 # Lab 2-1
 
