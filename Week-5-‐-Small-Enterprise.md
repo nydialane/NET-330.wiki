@@ -172,4 +172,10 @@ DG - 10.1.7.1
 
 ### Create DHCP Pools
 
+On Server: Services --> DHCP --> On
 
+- Must keep the default serverPool
+
+- Assign name, default gateway, start IP for DHCP pool, subnet mask(!!), and max users in the pool (there is no end IP for pool)
+
+make the serverPool vlan 1
