@@ -14,6 +14,7 @@
 | East Admin        | 310    | 192.168.31.0/24    | 192.168.31.1      |
 | Backbone (future) | 50     | 192.168.50.0/24    | *(not specified)* |
 
+
 ### Naming VLANS:
 
 `conf t`
