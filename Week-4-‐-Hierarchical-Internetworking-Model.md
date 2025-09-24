@@ -46,4 +46,8 @@ Trunk ports:
 
 `exit`
 
+
+SAVE!
+
+`copy run start` [must be in #]
 # Lab 4-1 [In class/Physical]
