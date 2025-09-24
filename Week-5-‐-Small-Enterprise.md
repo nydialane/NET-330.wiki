@@ -149,10 +149,27 @@ On Hospital Router:
 
 ### Configure trunk port
 
-interface FastEthernet0/1 [Core Switch]
-switchport mode trunk
-switchport trunk allowed vlan 100,120,140
-copy run start to save
+`interface FastEthernet0/1` [Core Switch]
 
+`switchport mode trunk`
+
+`switchport trunk allowed vlan 100,200,300`
+
+**SAVE!!**
+
+`copy run start` [Must be done in #]
+
+
+## Configure DHCP Server: 
+
+Assign address to server - 
+
+10.1.7.2 
+
+255.255.255.0
+
+DG - 10.1.7.1
+
+### Create DHCP Pools
 
 
