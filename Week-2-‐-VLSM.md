@@ -1,7 +1,5 @@
-ma
 
-
-
+[Correct-VLSM-Table.pdf](https://github.com/user-attachments/files/22517096/Correct-VLSM-Table.pdf)
 
 # Lab 2-1
 
