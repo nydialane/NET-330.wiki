@@ -65,9 +65,9 @@ On Hospital Router:
 
 `exit`
 
-**[REPEAT FOR ALL VLANS] **
+**[REPEAT FOR ALL VLANS]**
 
-Configure trunk ports -
+### Configure trunk ports -
 
 `interface FastEthernet0/1` [North-Core] or `interface FastEthernet0/2` [South-Core]
 
@@ -90,4 +90,6 @@ Configure trunk ports -
 **SAVE!!**
 
 `copy run start` [Must be done in #]
+
+
 
