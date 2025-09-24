@@ -10,7 +10,7 @@
 
 - Must keep the default serverPool
 
-- Assign name, default gateway, DNS server (if applicable) start IP for DHCP pool, subnet mask(!!), and max users in the pool (there is no end IP for pool)
+- Assign name, default gateway, DNS server (if applicable), start IP for DHCP pool, subnet mask(!!), and max users in the pool (there is no end IP for pool)
 
 <img width="1004" height="608" alt="image" src="https://github.com/user-attachments/assets/a68d6612-e404-4b7c-b04c-4a7508f040cd" />
 
