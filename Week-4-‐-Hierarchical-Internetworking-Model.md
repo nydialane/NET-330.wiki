@@ -1,5 +1,7 @@
 # Lab 4-1 [Packet Tracer]
 
+## VLSM Table:
+
 | VLAN Name         | VLAN # | Net/Mask           | Default Gateway   |
 |-------------------|--------|--------------------|-------------------|
 | West Clinic       | 100    | 192.168.10.0/24    | 192.168.10.1      |
@@ -10,7 +12,24 @@
 | East Admin        | 310    | 192.168.31.0/24    | 192.168.31.1      |
 | Backbone (future) | 50     | 192.168.50.0/24    | *(not specified)* |
 
+### Naming VLANS:
 
+`conf t`
 
+`vlan 100`
+
+`name WestClinic` [If you want a space in the name then use quotes]
+
+`exit`
+
+Assigning IP to VLAN:
+
+`conf t` 
+
+`interface vlan 100`
+
+`ip address 192.168.10.1 255.255.255.0` [don't forget subnet mask]
+
+`exit`
 
 # Lab 4-1 [In class/Physical]
