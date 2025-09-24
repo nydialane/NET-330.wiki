@@ -112,4 +112,47 @@ On Hospital Router:
 
 `copy run start` [Must be done in #]
 
+***
+
+## Configure North-Wing-Edge & South-Wing-Edge: 
+
+
+### Add VLANS
+
+`conf t`
+
+`vlan 100`
+
+`name Clinic`
+
+**[REPEAT FOR ALL VLANS]**
+
+### Assign 6 ports to Clinic:
+
+`interface range FastEthernet0/5-10`
+
+`switchport access vlan 100`
+
+`exit`
+
+### Assign 6 ports to Office:
+
+`interface range FastEthernet0/11-16`
+
+`switchport access vlan 300`
+
+### Assign 4 ports to Visitor
+
+`interface range FastEthernet0/17-20`
+
+`switchport access vlan 200`
+
+### Configure trunk port
+
+interface FastEthernet0/1 [Core Switch]
+switchport mode trunk
+switchport trunk allowed vlan 100,120,140
+copy run start to save
+
+
 
