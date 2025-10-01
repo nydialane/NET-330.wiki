@@ -1,4 +1,4 @@
-# Lab 6-1: NAT Configuration - Static NAT
+# **Lab 6-1: NAT Configuration - Static NAT**
 
 ## Configuration of Router Interfaces:
 
