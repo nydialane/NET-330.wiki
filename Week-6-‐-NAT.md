@@ -1,3 +1,6 @@
+[text](Lab 6-1: NAT Configuration - Static NAT)
+[text](Lab 6-2: NAT Configuration - PAT)
+
 # **Lab 6-1: NAT Configuration - Static NAT**
 
 ## Configuration of Router Interfaces:
