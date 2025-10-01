@@ -1,6 +1,6 @@
 [Lab 6-1: NAT Configuration - Static NAT](https://github.com/nydialane/NET-330/wiki/Week-6-%E2%80%90-NAT#lab-6-1-nat-configuration---static-nat)
 
-[Lab 6-2: NAT Configuration - PAT]()
+[Lab 6-2: NAT Configuration - PAT](https://github.com/nydialane/NET-330/wiki/Week-6-%E2%80%90-NAT#lab-6-2-nat-configuration--)
 
 # **Lab 6-1: NAT Configuration - Static NAT**
 
