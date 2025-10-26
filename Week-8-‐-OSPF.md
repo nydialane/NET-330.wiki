@@ -143,8 +143,11 @@ ip ospf message-digest-key 1 md5 password3
 ip ospf authentication message-digest
 
 
-password1 = MYPASS
-password2 = YOURPASS
-password3 = THEIRPASS
+* password1 = MYPASS
+
+* password2 = YOURPASS
+
+* password3 = THEIRPASS
+
  
  
