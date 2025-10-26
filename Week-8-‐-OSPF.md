@@ -46,7 +46,6 @@ In CLI:
 `network 10.1.1.0 0.0.0.7 area 0`
 
 In CLI:
-
 <img width="570" height="109" alt="image" src="https://github.com/user-attachments/assets/aac41009-3b40-4ea5-b309-4e06a56ad221" />
 
 ### border-router
@@ -55,6 +54,7 @@ In CLI:
 
 `network 10.1.1.0 0.0.0.7 area 0`
 
+In CLI:
 <img width="509" height="95" alt="image" src="https://github.com/user-attachments/assets/6aad9457-31f1-4ade-88f5-611352597d5f" />
  
  
