@@ -17,26 +17,35 @@
 ### west-router:
 
 `router ospf 1`
-`network 10.17.40.0 0.0.0.255 area 0`
-`network 10.17.1.32 0.0.0.3 area 0`
+
+`network 10.1.40.0 0.0.0.255 area 0`
+
+`network 10.1.1.32 0.0.0.3 area 0`
+
 
 ### east-router:
 
-network 10.17.20.0 0.0.0.255 area 0
+`router ospf 1`
 
-network 10.17.1.20 0.0.0.3 area 0
+`network 10.1.20.0 0.0.0.255 area 0`
+
+`network 10.1.1.20 0.0.0.3 area 0`
 
 ### datacenter-router:
 
-network 10.17.1.32 0.0.0.3 area 0
+`router ospf 1`
 
-network 10.17.1.20 0.0.0.3 area 0
+`network 10.1.1.32 0.0.0.3 area 0`
 
-network 10.17.1.0 0.0.0.3 area 0
+`network 10.1.1.20 0.0.0.3 area 0`
+
+`network 10.1.1.0 0.0.0.7 area 0`
 
 ### border-router
 
-network 10.17.1.0 0.0.0.3 area 0
+`router ospf 1`
+
+`network 10.1.1.0 0.0.0.7 area 0`
 
 
 
