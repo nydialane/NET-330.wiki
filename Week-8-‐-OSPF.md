@@ -1,4 +1,4 @@
-Subnet Table:
+## Subnet Table:
 
 | Network Name               | Network Address | Subnet Mask       | Default Gateway | Router acting as Gateway |
 |-----------------------------|-----------------|-------------------|-----------------|---------------------------|
@@ -8,9 +8,36 @@ Subnet Table:
 | East                        | 10.1.20.0       | 255.255.255.0     | 10.1.20.1       | East-Router              |
 | West                        | 10.1.40.0       | 255.255.255.0     | 10.1.40.1       | West-Router              |
 
-Packet Tracer File Setup:
+## Packet Tracer File Setup:
 
 <img width="971" height="710" alt="image" src="https://github.com/user-attachments/assets/a26154b1-8c9f-49c4-8050-66af087d8211" />
+
+## Setting Up OSPF:
+
+### west-router:
+
+`router ospf 1`
+`network 10.17.40.0 0.0.0.255 area 0`
+`network 10.17.1.32 0.0.0.3 area 0`
+
+### east-router:
+
+network 10.17.20.0 0.0.0.255 area 0
+
+network 10.17.1.20 0.0.0.3 area 0
+
+### datacenter-router:
+
+network 10.17.1.32 0.0.0.3 area 0
+
+network 10.17.1.20 0.0.0.3 area 0
+
+network 10.17.1.0 0.0.0.3 area 0
+
+### border-router
+
+network 10.17.1.0 0.0.0.3 area 0
+
 
 
 <img width="570" height="109" alt="image" src="https://github.com/user-attachments/assets/aac41009-3b40-4ea5-b309-4e06a56ad221" />
