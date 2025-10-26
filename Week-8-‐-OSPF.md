@@ -106,6 +106,9 @@ ip ospf message-digest-key 1 md5 password1 (password1 as an actual value)
 
 ip ospf authentication message-digest
 
+In CLI: 
+<img width="492" height="43" alt="image" src="https://github.com/user-attachments/assets/0b2f3a54-1aa0-4c65-aa33-59729836e5ed" />
+
 ### Nydia-East-Router2
 
 interface gig0/0 ( -> Nydia-DataCenter-Router3)
