@@ -1,1 +1,1 @@
-<img width="452" height="45" alt="image" src="https://github.com/user-attachments/assets/c6f63284-ef26-49a3-9bd1-075a389c4649" />
+<img width="570" height="109" alt="image" src="https://github.com/user-attachments/assets/aac41009-3b40-4ea5-b309-4e06a56ad221" />
