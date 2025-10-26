@@ -8,6 +8,9 @@ Subnet Table:
 | East                        | 10.1.20.0       | 255.255.255.0     | 10.1.20.1       | East-Router              |
 | West                        | 10.1.40.0       | 255.255.255.0     | 10.1.40.1       | West-Router              |
 
+Packet Tracer File Setup:
+
+<img width="971" height="710" alt="image" src="https://github.com/user-attachments/assets/a26154b1-8c9f-49c4-8050-66af087d8211" />
 
 
 <img width="570" height="109" alt="image" src="https://github.com/user-attachments/assets/aac41009-3b40-4ea5-b309-4e06a56ad221" />
