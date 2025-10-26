@@ -156,6 +156,13 @@ ip ospf authentication message-digest
 In CLI:
 <img width="635" height="257" alt="image" src="https://github.com/user-attachments/assets/7c851aad-d361-4325-8573-4f0dbaca0051" />
 
+Checking Authentication:
+
+`show ip ospf neighbor`
+
+`show ip ospf interface gig0/1` (interchange for different interfaces)
+
+<img width="640" height="917" alt="image" src="https://github.com/user-attachments/assets/854c75c7-31d7-4750-b369-f42e2285337c" />
 
 * password1 = MYPASS
 
