@@ -117,6 +117,10 @@ ip ospf message-digest-key 1 md5 password2
 
 ip ospf authentication message-digest
 
+In CLI: 
+<img width="528" height="46" alt="image" src="https://github.com/user-attachments/assets/d91064ce-fe07-4ea2-b585-4d7c37ed4aed" />
+
+
 ### Nydia-Border-Router1
 
 interface gig0/0 ( -> Nydia-DataCenter-Router3)
