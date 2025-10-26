@@ -16,7 +16,7 @@
 
 ### Format -
 
-`router ospf _instance_number_ (usually just 1)`
+router ospf _instance_number_ (usually just 1)
 
 ### west-router:
 
