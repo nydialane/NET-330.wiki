@@ -65,5 +65,52 @@ In CLI:
 
 In CLI:
 <img width="509" height="95" alt="image" src="https://github.com/user-attachments/assets/6aad9457-31f1-4ade-88f5-611352597d5f" />
+
+# Assignment 8 - OSPF Authentication
+
+
+### Nydia-West-Router4
+
+interface gig0/0 ( -> Nydia-DataCenter-Router3)
+
+ip ospf message-digest-key 1 md5 password1 (password1 as an actual value)
+
+ip ospf authentication message-digest
+
+### Nydia-East-Router2
+
+interface gig0/0 ( -> Nydia-DataCenter-Router3)
+
+ip ospf message-digest-key 1 md5 password2
+
+ip ospf authentication message-digest
+
+### Nydia-Border-Router1
+
+interface gig0/0 ( -> Nydia-DataCenter-Router3)
+
+ip ospf message-digest-key 1 md5 password3
+
+ip ospf authentication message-digest
+
+### Nydia-DataCenter-Router3
+
+interface gig0/0 ( -> Nydia-East-Router2)
+
+ip ospf message-digest-key 1 md5 password2
+
+ip ospf authentication message-digest
+
+interface gig0/1 ( -> Nydia-west-Router4)
+
+ip ospf message-digest-key 1 md5 password1
+
+ip ospf authentication message-digest
+
+interface gig0/2 ( -> Nydia-Border-Router1)
+
+ip ospf message-digest-key 1 md5 password3
+
+ip ospf authentication message-digest
  
  
