@@ -14,6 +14,10 @@
 
 ## Setting Up OSPF:
 
+### Format -
+
+`router ospf _instance_number_ (usually just 1)`
+
 ### west-router:
 
 `router ospf 1`
