@@ -68,6 +68,34 @@ In CLI:
 
 # Assignment 8 - OSPF Authentication
 
+Plain-text authentication:
+
+### Nydia-DataCenter-Router3
+
+interface GigabitEthernet0/0
+
+ip ospf authentication
+
+ip ospf authentication-key MYPASS
+
+
+### Nydia-West-Router4
+
+interface GigabitEthernet0/0
+
+ip ospf authentication
+
+ip ospf authentication-key MYPASS
+
+### Nydia-DataCenter-Router3
+
+show ip ospf interface GigabitEthernet0/0
+
+<img width="518" height="272" alt="image" src="https://github.com/user-attachments/assets/058092a7-ee9c-43f9-b230-99ec136153a1" />
+
+
+***
+
 
 ### Nydia-West-Router4
 
