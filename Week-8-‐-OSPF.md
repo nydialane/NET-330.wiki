@@ -18,6 +18,9 @@
 
 router ospf _instance_number_ (usually just 1)
 
+#(config-router) network _Network address_ _wildcard mask_ area 0
+
+
 ### west-router:
 
 `router ospf 1`
