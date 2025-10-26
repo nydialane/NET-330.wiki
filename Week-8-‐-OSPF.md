@@ -153,6 +153,9 @@ ip ospf message-digest-key 1 md5 password3
 
 ip ospf authentication message-digest
 
+In CLI:
+<img width="635" height="257" alt="image" src="https://github.com/user-attachments/assets/7c851aad-d361-4325-8573-4f0dbaca0051" />
+
 
 * password1 = MYPASS
 
