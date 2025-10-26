@@ -1,3 +1,15 @@
+Subnet Table:
+
+| Network Name               | Network Address | Subnet Mask       | Default Gateway | Router acting as Gateway |
+|-----------------------------|-----------------|-------------------|-----------------|---------------------------|
+| Border-to-Data Center       | 10.1.1.0        | 255.255.255.248   | 10.1.1.1        | Border                   |
+| East-Router2 to Data Center | 10.1.1.20       | 255.255.255.252   | 10.1.1.21       | East-Router              |
+| DataCenter-toWest Router4   | 10.1.1.32       | 255.255.255.252   | 10.1.1.33       | Data Center-Router       |
+| East                        | 10.1.20.0       | 255.255.255.0     | 10.1.20.1       | East-Router              |
+| West                        | 10.1.40.0       | 255.255.255.0     | 10.1.40.1       | West-Router              |
+
+
+
 <img width="570" height="109" alt="image" src="https://github.com/user-attachments/assets/aac41009-3b40-4ea5-b309-4e06a56ad221" />
 
 <img width="502" height="53" alt="image" src="https://github.com/user-attachments/assets/42ef5e2c-a90d-4745-ad14-be1242cb8cdb" />
