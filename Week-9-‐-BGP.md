@@ -29,5 +29,6 @@
 
 `network 172.16.10.0 0.0.0.255 area 0`
 
+<img width="860" height="553" alt="image" src="https://github.com/user-attachments/assets/abc6c9cb-5598-4805-8394-1c635200d540" />
 
 # 9-2 Build a Network Challenge 2- BGP
