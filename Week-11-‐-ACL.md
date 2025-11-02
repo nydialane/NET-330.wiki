@@ -55,11 +55,19 @@ Apply the ACL EXTEND-1 as a filter of outbound packets leaving R2 through Serial
 
 Test the Extended ACL:
 
-From PC-1, ping 200.200.200.1 on R1. These pings should fail, because all traffic from the 192.168.10.0/24 network is filtered when the destination is 200.200.200.1. If the destination is any other address, the pings should succeed. Confirm this by pinging PC-5 (192.169.30.10) from PC-1.
+PC-1 ping 200.200.200.1 on R1 (shouldn't work)
+
+<img width="487" height="326" alt="image" src="https://github.com/user-attachments/assets/c87d3de0-e085-435c-a328-29d3f55ef3b9" />
+
+Pinging PC-5 (192.169.30.10) from PC-1 (Should work)
+
+<img width="430" height="196" alt="image" src="https://github.com/user-attachments/assets/6e69b268-24af-4534-882f-0392bb34825f" />
 
 Save the config on all router
 
 `copy running-config startup-config`
 
+!!! **SKIP 4 - VTY** !!!
 
+Bonus Tasks
 
