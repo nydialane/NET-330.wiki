@@ -1,3 +1,7 @@
+
+<img width="1531" height="743" alt="image" src="https://github.com/user-attachments/assets/42584ba6-9356-4b10-a226-c0ce6f11f727" />
+
+
 # 9-1 Build-a-Network: Challenge 1
 
 
