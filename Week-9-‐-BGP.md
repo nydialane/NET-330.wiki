@@ -39,11 +39,11 @@
 
 ## BTV Router Config
 
-### Set default route 0.0.0.0 0.0.0.0 to 192.168.2.1 (ISP):
+Set default route 0.0.0.0 0.0.0.0 to 192.168.2.1 (ISP):
 
 `ip route 0.0.0.0 0.0.0.0 192.168.2.1`
 
-### Use "default-information originate" in OSPF config to send default route to other routers in the area:
+Use "default-information originate" in OSPF config to send default route to other routers in the area:
 
 `router ospf 1`
 
@@ -84,7 +84,7 @@ Change IP of fa0/1 to 192.168.2.2/30
 
 **fa0/1 - 192.168.3.1/30**
 
-**se0/1/0 - 192.168.4.1/30 **
+**se0/1/0 - 192.168.4.1/30**
 
 `router bgp 2054`
 
@@ -96,9 +96,9 @@ Change IP of fa0/1 to 192.168.2.2/30
 
 ### Partner Co Router
 
-**fa0/0 - 192.168.3.2/30 **
+**fa0/0 - 192.168.3.2/30**
 
-**fa0/1 - 10.15.6.1/24 **
+**fa0/1 - 10.15.6.1/24**
 
 `router bgp 34908`
 
@@ -106,9 +106,9 @@ Change IP of fa0/1 to 192.168.2.2/30
 
 ### Customer Co Router
 
-**se0/1/0 - 192.168.4.2/30 **
+**se0/1/0 - 192.168.4.2/30**
 
-**fa0/1 - 10.200.24.1/24 **
+**fa0/1 - 10.200.24.1/24**
 
 `router bgp 5132`
 
