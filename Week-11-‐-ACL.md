@@ -77,23 +77,15 @@ On R1 -
 
 Configure the network to deny all access from the ISP to the File Server (192.168.20.210). Allow access from any other device.
 
-`deny ip any host 192.168.20.210`
+`deny ip 200.200.200.0 0.0.0.255 host 192.168.20.210`
 
 Configure only Mail access to the Mail Server (192.168.20.200) 
 
-Blocking SMTP (TCP 25), POP3 (TCP 110), IMAP (TCP 143)
-
 `permit tcp any host 192.168.20.200 eq 25`
-
-`permit tcp any host 192.168.20.200 eq 110`
-
-`permit tcp any host 192.168.20.200 eq 143`
 
 Configure only Web access to the Web Server (192.168.20.201)
 
 `permit tcp any host 192.168.20.201 eq 80`
-
-`permit tcp any host 192.168.20.201 eq 443`
 
 Allow everything else
 
@@ -106,5 +98,16 @@ Apply to inbound traffic from ISP
 `interface FA0/0`
 
 `ip access-group FILTER_ISP in`
+
+Check Configuration
+
+`show access-lists`
+
+<img width="428" height="109" alt="image" src="https://github.com/user-attachments/assets/3b973cdf-af24-4076-9ab1-1a92d51cf56a" />
+
+
+
+
+
 
 
