@@ -7,7 +7,7 @@ Welcome to the NET-330 wiki!
 
 This course examines the basic principles and methodologies used in the design of both local and wide area networks. Topics include network options analysis, component and protocol selection, performance considerations and RFP development.
 
-Course Outcomes: This course will help students understand:
+Course Outcomes:
 
 * The role of network devices, operating systems, and protocols in a working network
 * Factors affecting network performance evolution of networks
