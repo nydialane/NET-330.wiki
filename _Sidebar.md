@@ -17,3 +17,5 @@
 [Week 11 - ACL](https://github.com/nydialane/NET-330/wiki/Week-11-%E2%80%90-ACL)
 
 [Week 12 - IPv6](https://github.com/nydialane/NET-330/wiki/Week-12-%E2%80%90-IPv6)
+
+[Week 13 - VPN](https://github.com/nydialane/NET-330/wiki/Week-13-%E2%80%90-VPN)
