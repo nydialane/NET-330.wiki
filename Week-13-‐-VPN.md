@@ -3,7 +3,10 @@
 
 ## Configure Interfaces: 
 
-Champlain Server - 172.16.84.100
+Champlain Server - 
+Ip Address - 172.16.84.100
+Default Gateway - 172.16.84.1
+
 
 Champlain Router - 
 `FA0/1: 172.16.84.1/24`
@@ -21,7 +24,9 @@ VTEL ISP -
 
 Middlebury Router - 
 
-Middlebury Server: 192.168.25.50
+Middlebury Server: 
+Ip Address - 192.168.25.50
+Default Gateway - 192.168.25.1
 
 `FA0/0: 140.230.18.2/24`
 
